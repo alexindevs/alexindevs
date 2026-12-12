@@ -29,9 +29,9 @@ If you’re working on something interesting — or want to chat about backend a
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/alexindevs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="alexindevs" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/esther-ohiomame-50a8a0240" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/esther-ohiomame-50a8a0240" height="30" width="40" /></a>
-<a href="https://instagram.com/alexindevs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="alexindevs" height="30" width="40" /></a>
+<a href="https://x.com/alexindevs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="alexindevs" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/alexindevs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/alexindevs" height="30" width="40" /></a>
+<a href="https://instagram.com/alexin.devs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="alexindevs" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
