@@ -14,7 +14,10 @@ I approach engineering with a focus on clarity, reliability, and long-term susta
 - **Other**: Linux, CI/CD, basic Terraform, monitoring & logs
 
 ### 🧩 Projects
-- **InfraBuddy** – Infrastructure scaffolding tool for modern backend stacks (Docker, GitHub Actions, Terraform, and more)
+- **InfraBuddy** – Infrastructure scaffolding tool for modern backend stacks (Docker, GitHub Actions, Terraform, and more) ([try it](https://infrabuddy-frontend.vercel.app/))
+- **Mentem** – Desktop focus app that plans your day into work blocks and runs continuous pomodoros ([releases](https://github.com/alexindevs/mentem/releases))
+- **Jackpot** – Realtime 6-player social deduction card game based on a Nigerian classic, with a Go and WebSocket backend ([jackpot.start.ng](https://jackpot.start.ng))
+- **Surespot** – Food delivery platform for Surespot Eatery, with Paystack payments and a rider app on Google Play ([surespot.ng](https://surespot.ng))
 
 ### 🎯 What I Value
 - Simplicity in architecture
